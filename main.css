@@ -62,3 +62,40 @@ h2 {
 .error {
     color: red
 }
+
+/* Carousel */
+#carousel-imagens {
+    max-width: 960px;
+    margin: 30px auto 0;
+}
+
+#carousel-imagens img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.slick-dots {
+    bottom: -32px;
+}
+
+.slick-dotted.slick-slider {
+    margin-bottom: 40px;
+}
+
+/* Campo com erro */
+.form-campo input.error {
+    border-color: red;
+}
+
+label.error {
+    display: block;
+    margin-top: 5px;
+    font-weight: normal;
+}
+
+@media (max-width: 640px) {
+    #carousel-imagens img {
+        height: 220px;
+    }
+}
